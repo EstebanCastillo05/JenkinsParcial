@@ -1,0 +1,9 @@
+version: '3'
+
+services:
+  app:
+    image: 24.199.119.38:4000/login-app:v1
+    ports:
+      - "3001:6000"  
+    environment:
+      - PORT=6000
